@@ -1,0 +1,66 @@
+# =========================
+# Auto Detect Text Files
+# =========================
+
+* text=auto
+
+# =========================
+# C++
+# =========================
+
+*.cpp text
+*.h text
+*.hpp text
+*.c text
+
+# =========================
+# Qt
+# =========================
+
+*.ui text
+*.qrc text
+*.pro text
+
+# =========================
+# CMake
+# =========================
+
+CMakeLists.txt text
+*.cmake text
+
+# =========================
+# Scripts
+# =========================
+
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# =========================
+# JSON / Config
+# =========================
+
+*.json text
+*.ini text
+*.yaml text
+*.yml text
+
+# =========================
+# Binary Files
+# =========================
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+
+*.dll binary
+*.so binary
+*.exe binary
+
+# =========================
+# Line Endings
+# =========================
+
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
